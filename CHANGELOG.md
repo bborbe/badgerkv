@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- chore: update github.com/bborbe/collection to v1.21.9, github.com/bborbe/errors to v1.7.1, github.com/bborbe/kv to v1.21.31, github.com/onsi/ginkgo/v2 to v2.35.0
+
 ## v1.11.35
 
 - chore: remove stale vulnerability ignore IDs that no longer apply (govulncheck, trivy)
